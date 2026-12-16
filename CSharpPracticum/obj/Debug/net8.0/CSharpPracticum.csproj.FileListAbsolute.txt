@@ -1,0 +1,16 @@
+C:\Users\intet\source\repos\CSharpPracticum\bin\Debug\net8.0\CSharpPracticum.exe
+C:\Users\intet\source\repos\CSharpPracticum\bin\Debug\net8.0\CSharpPracticum.deps.json
+C:\Users\intet\source\repos\CSharpPracticum\bin\Debug\net8.0\CSharpPracticum.runtimeconfig.json
+C:\Users\intet\source\repos\CSharpPracticum\bin\Debug\net8.0\CSharpPracticum.runtimeconfig.dev.json
+C:\Users\intet\source\repos\CSharpPracticum\bin\Debug\net8.0\CSharpPracticum.dll
+C:\Users\intet\source\repos\CSharpPracticum\bin\Debug\net8.0\CSharpPracticum.pdb
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\CSharpPracticum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\CSharpPracticum.AssemblyInfoInputs.cache
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\CSharpPracticum.AssemblyInfo.cs
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\CSharpPracticum.csproj.CoreCompileInputs.cache
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\CSharpPracticum.dll
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\refint\CSharpPracticum.dll
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\CSharpPracticum.pdb
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\CSharpPracticum.genruntimeconfig.cache
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\ref\CSharpPracticum.dll
+C:\Users\intet\source\repos\CSharpPracticum\obj\Debug\net8.0\CSharpPr.960782D0.Up2Date
