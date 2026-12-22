@@ -34,3 +34,9 @@ dotnet run --project CSharpPracticum
 =======
 Строка конфликта: вариант из conflict-branch-2
 >>>>>>> conflict-branch-2
+
+rebase demo 1
+
+rebase demo 2
+
+rebase demo 3
