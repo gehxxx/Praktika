@@ -48,3 +48,5 @@ squash 2
 squash 3
 
 squash 4
+
+commit 1
