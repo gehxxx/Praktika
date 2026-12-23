@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="CSharpPracticum.Tests/CSharpPracticum.Tests.csproj" />
   <Project Path="CSharpPracticum/CSharpPracticum.csproj" />
+  <Project Path="DatabaseApp/DatabaseApp.csproj" />
 </Solution>
