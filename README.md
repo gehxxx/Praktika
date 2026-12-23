@@ -40,3 +40,11 @@ rebase demo 1
 rebase demo 2
 
 rebase demo 3
+
+squash 1
+
+squash 2
+
+squash 3
+
+squash 4
