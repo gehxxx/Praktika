@@ -1,0 +1,81 @@
+﻿<Window x:Class="RepairService.Pages.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Настройки"
+        Height="700"
+        Width="510"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#F4F6FA">
+
+    <Window.Resources>
+        <DropShadowEffect x:Key="CardShadow" BlurRadius="18" ShadowDepth="3" Opacity="0.06" Color="#0F172A"/>
+        <Style x:Key="PrimaryBtn" TargetType="Button">
+            <Setter Property="Background" Value="#2563EB"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Bd" Background="{TemplateBinding Background}" CornerRadius="8">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#1D4ED8"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="24">
+        <StackPanel>
+            <TextBlock Text="Настройки"
+                       FontSize="27"
+                       FontWeight="Bold"
+                       Foreground="#1E293B"
+                       Margin="0,0,0,20"/>
+
+            <Border Background="White" CornerRadius="14" Padding="20" Margin="0,0,0,14" Effect="{StaticResource CardShadow}">
+                <StackPanel>
+                    <TextBlock Text="Оформление" FontSize="18" FontWeight="SemiBold" Foreground="#1E293B" Margin="0,0,0,10"/>
+                    <TextBlock Text="Выберите тему приложения" Foreground="#64748B" Margin="0,0,0,8"/>
+                    <ComboBox x:Name="ThemeComboBox" Height="36" VerticalContentAlignment="Center" SelectedIndex="0" SelectionChanged="ThemeComboBox_SelectionChanged">
+                        <ComboBoxItem Content="Светлая"/>
+                        <ComboBoxItem Content="Тёмная"/>
+                    </ComboBox>
+                </StackPanel>
+            </Border>
+
+            <Border Background="White" CornerRadius="14" Padding="20" Margin="0,0,0,14" Effect="{StaticResource CardShadow}">
+                <StackPanel>
+                    <TextBlock Text="О программе" FontSize="18" FontWeight="SemiBold" Foreground="#1E293B" Margin="0,0,0,10"/>
+                    <TextBlock Text="RepairService" FontSize="17" FontWeight="Bold" Foreground="#2563EB"/>
+                    <TextBlock Text="Система записи клиентов на ремонт" Foreground="#475569" Margin="0,4,0,12" TextWrapping="Wrap"/>
+                    <TextBlock Text="Версия: 1.0.0" Foreground="#334155" Margin="0,0,0,3"/>
+                    <TextBlock Text="Платформа: Windows / WPF" Foreground="#334155" Margin="0,0,0,3"/>
+                    <TextBlock Text="База данных: RepairServiceDB" Foreground="#334155"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="White" CornerRadius="14" Padding="20" Effect="{StaticResource CardShadow}">
+                <StackPanel>
+                    <TextBlock Text="Разработчик" FontSize="18" FontWeight="SemiBold" Foreground="#1E293B" Margin="0,0,0,6"/>
+                    <TextBlock Text="gehxxx" FontSize="14" Foreground="#475569"/>
+                </StackPanel>
+            </Border>
+
+            <Button Content="Закрыть"
+                    Style="{StaticResource PrimaryBtn}"
+                    Height="42"
+                    FontSize="15"
+                    Margin="0,20,0,0"
+                    Click="CloseButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
